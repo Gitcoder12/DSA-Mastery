@@ -15,6 +15,10 @@ An implementation-first map of data structures and algorithms: foundations, inte
 - Advanced: string indexes, geometry, randomized, approximation, and streaming algorithms.
 - Research: algorithms with predictions, learned indexes, graph learning, graph transformers, streaming optimization.
 
+## Worked examples
+
+Start with [examples/README.md](examples/README.md) for worked examples, realistic applications, edge cases, alternative algorithms, and a keep/optimize/replace verdict for each implemented algorithm.
+
 ## Quality rules
 Every implementation must include constraints, edge cases, tests, complexity, and a runnable example. Benchmarks must identify the baseline and environment. Label methods Established, Production technique, Research/experimental, or Theory. A paper is not automatically production-ready.
 
